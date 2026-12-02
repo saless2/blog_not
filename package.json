@@ -1,0 +1,1 @@
+{"name":"blog-pessoal","private":true,"type":"module","scripts":{"build":"node build.mjs","demo":"node build.mjs --demo"},"engines":{"node":">=18"}}

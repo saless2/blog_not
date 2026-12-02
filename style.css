@@ -1,0 +1,34 @@
+:root{--bg:#fdfbf8;--ink:#4a3628;--soft:#8a6f5c;--line:#ecdfd3;--rose:#f1dcd3;--sage:#dde5d3;--sky:#dbe4ea;--sand:#f3e8d8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.75 'Newsreader',Georgia,serif}
+a{color:inherit}img{max-width:100%;display:block}
+.wrap{max-width:1000px;margin:0 auto;padding:0 28px}
+header.top{padding:56px 0 8px}
+.brand{font-size:clamp(2.4rem,6vw,4rem);line-height:1.05;letter-spacing:-.02em;text-decoration:none;font-weight:400}
+.tagline{color:var(--soft);font-style:italic;max-width:30em;margin:14px 0 0}
+nav.filters{display:flex;gap:10px;margin:36px 0 8px;flex-wrap:wrap;font-family:'Figtree',system-ui,sans-serif;font-size:15px}
+nav.filters button{border:1px solid var(--line);background:#fff;color:var(--ink);padding:7px 16px;border-radius:99px;cursor:pointer;font:inherit}
+nav.filters button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+nav.filters button:focus-visible,a:focus-visible{outline:2px solid var(--soft);outline-offset:3px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:28px;padding:28px 0 80px}
+.card{display:flex;flex-direction:column;text-decoration:none;border-radius:26px 26px 26px 6px;overflow:hidden;background:var(--rose);transition:transform .25s}
+.card:hover{transform:translateY(-4px)}
+.card.mente{background:var(--sky)}.card.c2{background:var(--sage)}.card.c3{background:var(--sand)}
+.card .ph{aspect-ratio:4/3;object-fit:cover;width:100%}
+.card .in{padding:26px 26px 30px}
+.meta{font:14px 'Figtree',system-ui,sans-serif;color:var(--soft)}
+.card h2{font-size:1.55rem;line-height:1.2;margin:8px 0 10px;font-weight:500}
+.card p{margin:0;font-size:1rem;line-height:1.55;color:#5e4637}
+article{max-width:680px;margin:0 auto;padding:48px 28px 100px}
+article .back{font:15px 'Figtree',system-ui,sans-serif;color:var(--soft);text-decoration:none}
+article h1{font-size:clamp(2.2rem,5vw,3.3rem);line-height:1.1;font-weight:400;margin:28px 0 12px;letter-spacing:-.015em}
+article .cover{border-radius:26px 26px 26px 6px;margin:36px 0;width:100%}
+article h2,article h3,article h4{font-weight:500;line-height:1.25;margin:2.2em 0 .5em}
+article p{margin:0 0 1.3em}
+article blockquote{margin:2em 0;padding:4px 0 4px 24px;border-left:3px solid var(--rose);font-style:italic;font-size:1.15em}
+article aside{background:var(--sand);border-radius:18px;padding:18px 24px;margin:2em 0}
+article hr{border:0;height:1px;background:var(--line);margin:3em 0}
+article figure{margin:2.2em 0}article figure img{border-radius:18px}
+figcaption{font:14px 'Figtree',system-ui,sans-serif;color:var(--soft);margin-top:8px}
+footer{border-top:1px solid var(--line);padding:36px 0 56px;color:var(--soft);font-size:.95rem}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}

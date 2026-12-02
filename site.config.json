@@ -1,0 +1,9 @@
+{
+  "title": "Entre quartos",
+  "tagline": "Notas de um pai sobre cuidar de uma criança e de uma cabeça.",
+  "about": "Escrevo sobre paternidade e saúde mental, do jeito que vivo: devagar, sem resposta pronta.",
+  "lang": "pt-BR",
+  "categories": ["Paternidade", "Mente"],
+  "publishedValue": "Publicado",
+  "props": { "title": "Título", "status": "Status", "date": "Data", "category": "Categoria", "summary": "Resumo" }
+}
